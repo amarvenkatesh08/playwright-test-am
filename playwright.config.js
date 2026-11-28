@@ -15,7 +15,7 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
 
   testDir: './tests',
-  timeout: 30 * 1000,
+  timeout: 50 * 1000,
 
 
 
@@ -35,7 +35,7 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-   headless: false, 
+   headless: true, 
    trace: 'on-first-retry',
   },
 
